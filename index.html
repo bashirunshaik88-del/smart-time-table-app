@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Timetable Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📅 Smart Timetable Generator</h1>
+
+<div class="container">
+
+  <h3>Class A</h3>
+  <input id="subA" placeholder="Subjects (comma separated)">
+  <input id="facA" placeholder="Faculty (same order)">
+
+  <h3>Class B</h3>
+  <input id="subB" placeholder="Subjects">
+  <input id="facB" placeholder="Faculty">
+
+  <h3>Class C</h3>
+  <input id="subC" placeholder="Subjects">
+  <input id="facC" placeholder="Faculty">
+
+  <h3>Time Slots</h3>
+  <input id="slots" placeholder="7:30-8:25,8:25-9:20,9:20-10:15,10:45-11:40,11:40-12:35">
+
+  <h3>Select Classes</h3>
+  <select id="classes" multiple>
+    <option>Class A</option>
+    <option>Class B</option>
+    <option>Class C</option>
+  </select>
+
+  <br><br>
+  <button onclick="generate()">Generate Timetable</button>
+  <button onclick="checkClash()">Check Clashes</button>
+
+</div>
+
+<div id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
